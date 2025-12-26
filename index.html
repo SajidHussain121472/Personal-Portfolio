@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sajid Hussain | Software Engineer & SOC Analyst</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Roboto+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress"></div>
+    
+    <!-- Back to Top Button -->
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#home" class="logo" aria-label="Home">
+                <span class="logo-text">Sajid<span class="logo-highlight">H.</span></span>
+                <span class="logo-pulse"></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">
+                    <i class="fas fa-home nav-icon"></i>
+                    <span>Home</span>
+                </a></li>
+                <li><a href="#about" class="nav-link">
+                    <i class="fas fa-user nav-icon"></i>
+                    <span>About</span>
+                </a></li>
+                <li><a href="#projects" class="nav-link">
+                    <i class="fas fa-code nav-icon"></i>
+                    <span>Projects</span>
+                </a></li>
+                <li><a href="#contact" class="nav-link">
+                    <i class="fas fa-envelope nav-icon"></i>
+                    <span>Contact</span>
+                </a></li>
+            </ul>
+            <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-bg-element"></div>
+            <div class="hero-bg-element"></div>
+            <div class="hero-bg-element"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="welcome-text">
+                        <span class="welcome-badge">
+                            <i class="fas fa-hand-wave"></i>
+                            <span class="hi">Hi, I'm</span>
+                        </span>
+                        <h1 class="typing-text">
+                            <span class="text"></span>
+                            <span class="cursor">|</span>
+                        </h1>
+                    </div>
+                    <p class="subtitle">Software Engineering Student & Cybersecurity Enthusiast</p>
+                    <p class="description">I am Sajid Hussain, currently pursuing BS Software Engineering at IM Sciences Peshawar. Passionate about cybersecurity, network protection, and building secure software solutions.</p>
+                    
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary btn-animated">
+                            <i class="fas fa-code"></i>
+                            <span>View Projects</span>
+                            <div class="btn-shine"></div>
+                        </a>
+                        <a href="#contact" class="btn btn-outline btn-animated">
+                            <i class="fas fa-paper-plane"></i>
+                            <span>Contact Me</span>
+                        </a>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                            <span class="social-tooltip">GitHub</span>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                            <span class="social-tooltip">LinkedIn</span>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                            <span class="social-tooltip">Twitter</span>
+                        </a>
+                        <a href="#" class="social-link" aria-label="CodePen">
+                            <i class="fab fa-codepen"></i>
+                            <span class="social-tooltip">CodePen</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hero-image">
+                    <div class="image-container">
+                        <div class="image-wrapper">
+                            <img src="sajid.jpg" alt="Sajid Hussain - Software Engineer" loading="lazy">
+                            <div class="image-overlay"></div>
+                        </div>
+                        <div class="image-border-animated"></div>
+                        <div class="image-shine"></div>
+                        
+                        <div class="tech-stack">
+                            <div class="tech-item">
+                                <div class="tech-icon">
+                                    <i class="fab fa-python"></i>
+                                </div>
+                                <span class="tech-name">Python</span>
+                            </div>
+                            <div class="tech-item">
+                                <div class="tech-icon">
+                                    <i class="fas fa-shield-alt"></i>
+                                </div>
+                                <span class="tech-name">Security</span>
+                            </div>
+                            <div class="tech-item">
+                                <div class="tech-icon">
+                                    <i class="fas fa-server"></i>
+                                </div>
+                                <span class="tech-name">Networking</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-header-decor">
+                    <span class="section-number">01</span>
+                    <div class="section-line"></div>
+                </div>
+                <h2 class="section-title">About <span class="highlight">Me</span></h2>
+                <p class="section-subtitle">Get to know me better</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-frame">
+                        <div class="frame-content">
+                            <img src="sajid.jpg" alt="Sajid Hussain - About" loading="lazy">
+                            <div class="frame-overlay">
+                                <div class="frame-text">
+                                    <h3>Sajid Hussain</h3>
+                                    <p>Software Engineer</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="frame-decoration"></div>
+                        <div class="frame-corner frame-corner-tl"></div>
+                        <div class="frame-corner frame-corner-tr"></div>
+                        <div class="frame-corner frame-corner-bl"></div>
+                        <div class="frame-corner frame-corner-br"></div>
+                    </div>
+                </div>
+                
+                <div class="about-text">
+                    <h3>Cybersecurity Focused <span class="text-gradient">Developer</span></h3>
+                    <p>I'm Sajid Hussain, a passionate Software Engineering student at IM Sciences Peshawar with a strong focus on cybersecurity, ethical hacking, and secure software development. My goal is to bridge the gap between software engineering and cybersecurity.</p>
+                    
+                    <div class="about-details">
+                        <div class="detail-item">
+                            <div class="detail-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <div class="detail-content">
+                                <h4>Education</h4>
+                                <p class="detail-main">BS Software Engineering</p>
+                                <p class="detail-sub">IM Sciences Peshawar</p>
+                            </div>
+                            <div class="detail-hover"></div>
+                        </div>
+                        
+                        <div class="detail-item">
+                            <div class="detail-icon">
+                                <i class="fas fa-certificate"></i>
+                            </div>
+                            <div class="detail-content">
+                                <h4>Certifications</h4>
+                                <p class="detail-main">Cybersecurity Basics</p>
+                                <p class="detail-sub">Networking Fundamentals</p>
+                            </div>
+                            <div class="detail-hover"></div>
+                        </div>
+                        
+                        <div class="detail-item">
+                            <div class="detail-icon">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <div class="detail-content">
+                                <h4>Specialization</h4>
+                                <p class="detail-main">Secure Development</p>
+                                <p class="detail-sub">Network Security</p>
+                            </div>
+                            <div class="detail-hover"></div>
+                        </div>
+                    </div>
+                    
+                    <a href="#contact" class="btn btn-primary btn-animated">
+                        <i class="fas fa-download"></i>
+                        <span>Download CV</span>
+                        <div class="btn-shine"></div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-header-decor">
+                    <span class="section-number">02</span>
+                    <div class="section-line"></div>
+                </div>
+                <h2 class="section-title">My <span class="highlight">Projects</span></h2>
+                <p class="section-subtitle">Showcase of my work</p>
+            </div>
+            
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?ixlib=rb-4.0.3&auto=format&fit=crop&w=1770&q=80" 
+                             alt="Cricket League Organizer" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-overlay-content">
+                                <a href="#" class="project-link" aria-label="View Project">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <div class="project-stats">
+                                    <span><i class="fas fa-code"></i> 85%</span>
+                                    <span><i class="fas fa-calendar"></i> 2023</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-label">
+                            <span class="project-type">Desktop App</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">C#</span>
+                            <span class="tag">MySQL</span>
+                            <span class="tag">.NET</span>
+                        </div>
+                        <h3 class="project-title">Cricket League Organizer</h3>
+                        <p class="project-description">Comprehensive desktop application for managing cricket leagues, team rosters, match scheduling, and player statistics with real-time updates.</p>
+                        
+                        <div class="project-footer">
+                            <div class="project-meta">
+                                <span class="project-role">
+                                    <i class="fas fa-user"></i>
+                                    Lead Developer
+                                </span>
+                                <span class="project-duration">
+                                    <i class="fas fa-clock"></i>
+                                    3 Months
+                                </span>
+                            </div>
+                            <a href="#" class="project-details">
+                                <span>View Details</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1770&q=80" 
+                             alt="Health Support System" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-overlay-content">
+                                <a href="#" class="project-link" aria-label="View Project">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <div class="project-stats">
+                                    <span><i class="fas fa-code"></i> 90%</span>
+                                    <span><i class="fas fa-calendar"></i> 2023</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-label">
+                            <span class="project-type">System Design</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">UML</span>
+                            <span class="tag">MySQL</span>
+                            <span class="tag">Design</span>
+                        </div>
+                        <h3 class="project-title">Health Support System</h3>
+                        <p class="project-description">Complete healthcare management system design with patient tracking, appointment scheduling, activity monitoring, and reporting features.</p>
+                        
+                        <div class="project-footer">
+                            <div class="project-meta">
+                                <span class="project-role">
+                                    <i class="fas fa-user"></i>
+                                    System Designer
+                                </span>
+                                <span class="project-duration">
+                                    <i class="fas fa-clock"></i>
+                                    2 Months
+                                </span>
+                            </div>
+                            <a href="#" class="project-details">
+                                <span>View Details</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1770&q=80" 
+                             alt="Network Security Analyzer" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-overlay-content">
+                                <a href="#" class="project-link" aria-label="View Project">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <div class="project-stats">
+                                    <span><i class="fas fa-code"></i> 75%</span>
+                                    <span><i class="fas fa-calendar"></i> 2023</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-label">
+                            <span class="project-type">Security Tool</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Security</span>
+                            <span class="tag">Kali Linux</span>
+                        </div>
+                        <h3 class="project-title">Network Security Analyzer</h3>
+                        <p class="project-description">Advanced security tool for network analysis, vulnerability detection, and threat monitoring using Kali Linux and Python.</p>
+                        
+                        <div class="project-footer">
+                            <div class="project-meta">
+                                <span class="project-role">
+                                    <i class="fas fa-user"></i>
+                                    Security Analyst
+                                </span>
+                                <span class="project-duration">
+                                    <i class="fas fa-clock"></i>
+                                    4 Months
+                                </span>
+                            </div>
+                            <a href="#" class="project-details">
+                                <span>View Details</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-header-decor">
+                    <span class="section-number">03</span>
+                    <div class="section-line"></div>
+                </div>
+                <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+                <p class="section-subtitle">Let's work together</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                            <div class="info-icon-pulse"></div>
+                        </div>
+                        <div class="info-content">
+                            <h4>Email</h4>
+                            <p>sajid.hussain.bsse@gmail.com</p>
+                            <a href="mailto:sajid.hussain.bsse@gmail.com" class="info-action">
+                                Send Email <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                        <div class="info-hover"></div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fab fa-linkedin"></i>
+                            <div class="info-icon-pulse"></div>
+                        </div>
+                        <div class="info-content">
+                            <h4>LinkedIn</h4>
+                            <p>linkedin.com/in/sajidhussain12/</p>
+                            <a href="#" class="info-action">
+                                Connect <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                        <div class="info-hover"></div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div class="info-icon-pulse"></div>
+                        </div>
+                        <div class="info-content">
+                            <h4>Location</h4>
+                            <p>Peshawar, Pakistan</p>
+                            <a href="#" class="info-action">
+                                View Map <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                        <div class="info-hover"></div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="contactForm" novalidate>
+                        <div class="form-header">
+                            <h3>Send a Message</h3>
+                            <p>I'll respond within 24 hours</p>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required 
+                                   placeholder="Your Name *">
+                            <label for="name">Name</label>
+                            <div class="form-underline"></div>
+                            <div class="form-focus"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required 
+                                   placeholder="Your Email *">
+                            <label for="email">Email</label>
+                            <div class="form-underline"></div>
+                            <div class="form-focus"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" required 
+                                   placeholder="Subject *">
+                            <label for="subject">Subject</label>
+                            <div class="form-underline"></div>
+                            <div class="form-focus"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="message" name="message" required 
+                                      placeholder="Your Message *" rows="5"></textarea>
+                            <label for="message">Message</label>
+                            <div class="form-underline"></div>
+                            <div class="form-focus"></div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-animated btn-submit">
+                            <i class="fas fa-paper-plane"></i>
+                            <span>Send Message</span>
+                            <div class="btn-shine"></div>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-wave">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+            </svg>
+        </div>
+        
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="footer-logo-main">
+                        <h3>Sajid<span class="logo-highlight">Hussain</span></h3>
+                        <div class="footer-logo-pulse"></div>
+                    </div>
+                    <p>Software Engineering Student & Cybersecurity Enthusiast</p>
+                    <div class="footer-social">
+                        <a href="#" class="footer-social-link" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" class="footer-social-link" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="footer-social-link" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="footer-social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home" class="footer-link">
+                            <i class="fas fa-chevron-right"></i>
+                            <span>Home</span>
+                        </a></li>
+                        <li><a href="#about" class="footer-link">
+                            <i class="fas fa-chevron-right"></i>
+                            <span>About</span>
+                        </a></li>
+                        <li><a href="#projects" class="footer-link">
+                            <i class="fas fa-chevron-right"></i>
+                            <span>Projects</span>
+                        </a></li>
+                        <li><a href="#contact" class="footer-link">
+                            <i class="fas fa-chevron-right"></i>
+                            <span>Contact</span>
+                        </a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-newsletter">
+                    <h4>Stay Updated</h4>
+                    <p>Subscribe to my newsletter for latest updates</p>
+                    <form class="newsletter-form">
+                        <div class="newsletter-group">
+                            <input type="email" placeholder="Enter your email" required>
+                            <button type="submit" class="newsletter-btn" aria-label="Subscribe">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; <span id="current-year">2023</span> Sajid Hussain. All rights reserved.</p>
+                    <p class="footer-made-with">
+                        Made with <i class="fas fa-heart"></i> and <i class="fas fa-code"></i>
+                    </p>
+                </div>
+                
+                <div class="footer-legal">
+                    <a href="#" class="legal-link">Privacy Policy</a>
+                    <span class="separator">•</span>
+                    <a href="#" class="legal-link">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
